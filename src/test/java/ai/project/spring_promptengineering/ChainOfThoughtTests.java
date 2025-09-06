@@ -5,11 +5,6 @@ import org.junit.jupiter.api.Test;
 import org.springframework.ai.chat.model.ChatResponse;
 import org.springframework.ai.chat.prompt.PromptTemplate;
 
-
-
-/**
- * Created by jt, Spring Framework Guru.
- */
 public class ChainOfThoughtTests extends BaseTestClass {
 
     /*
